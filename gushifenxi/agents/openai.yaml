@@ -1,0 +1,7 @@
+interface:
+  display_name: "gushifenxi"
+  short_description: "中文股票与产业链深度基本面研究"
+  default_prompt: "Use $gushifenxi to analyze a stock, company, industry, value chain, material, equipment, or technology route in Chinese."
+
+policy:
+  allow_implicit_invocation: true
